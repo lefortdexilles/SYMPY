@@ -4,3 +4,4 @@ ipywidgets
 matplotlib
 openpyxl
 voila
+ipykernel
